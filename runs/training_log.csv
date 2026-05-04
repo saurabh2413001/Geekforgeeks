@@ -1,3 +1,3 @@
-epoch,train_loss,val_loss,mean_iou
-1,1.0613,0.5832,0.3769
-2,0.8015,0.5370,0.4098
+version https://git-lfs.github.com/spec/v1
+oid sha256:d32becdfb6444a6f7d5aec248dcee3466755e4e01f5136825c54e91fa9328912
+size 108
