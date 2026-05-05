@@ -1,8 +1,0 @@
-[33me434ae8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m track png files with LFS
-[33mda55979[m remove large test images from LFS
-[33mf8ccb57[m first commit
-[33m7c5bafa[m migrate model files to Git LFS
-[33me8e6f4e[m add new files
-[33m72b6cdb[m Track large files with Git LFS
-[33m57a8c43[m add new files
-[33ma1e76c3[m dataset is not given yet
